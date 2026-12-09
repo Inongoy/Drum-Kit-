@@ -1,47 +1,42 @@
 # Drum-Kit
-## By: Innocent Ngoy
 
-## Description
-This is a simple drum kit made using HTML, CSS, and inline JavaScript.
+A drum kit you play with your keyboard. Press a key and the matching drum sound plays.
+
+Live site: https://inongoy.github.io/Drum-Kit-/
+
+## Why I built it
+I wanted to learn how to play audio and respond to keyboard events in JavaScript, and how to use CSS transitions for visual feedback.
 
 ## Features
-Play drum sounds by clicking on the drum pads or pressing corresponding keys.
-Interactive design that highlights the active drum pad when played.
+- Nine sounds mapped to the keys A, S, D, F, G, H, J, K and L.
+- The pad lights up while its sound plays.
+- Pressing a key again restarts the sound, so you can play fast.
 
-## Technologies Used
- - HTML: Used to structure the drum kit interface.
- - CSS: Used for styling and layout.
- - Inline JavaScript: Used for handling drum sounds and interactivity.
+| Key | Sound | Key | Sound | Key | Sound |
+| --- | --- | --- | --- | --- | --- |
+| A | clap | D | kick | G | boom |
+| S | hihat | F | openhat | H | ride |
+| J | snare | K | tom | L | tink |
 
-## Getting Started
-To use the drum kit, simply open the index.html file in your web browser. The drum kit interface will load, and you can start playing the drums.
+## Built with
+HTML, CSS and JavaScript. The script is inline in `index.html`. The sounds are `.wav` files in `sounds/`.
 
-## Usage
-- Click on the drum pads to play the corresponding drum sounds.
-- Alternatively, press the keys listed on the drum pads to play the sounds.
-- Each drum pad has a unique sound associated with it.
-- When a drum pad is played, it will visually highlight to provide feedback.
+## Running it
+```bash
+git clone https://github.com/Inongoy/Drum-Kit-.git
+cd Drum-Kit-
+```
 
+Open `index.html` in your browser and press the keys.
 
-## Example
-To play a drum sound, follow these steps:
+## Known issues
+- Keyboard only. Clicking or tapping the pads does not play a sound. My old README said it did, but the code only listens for key presses.
+- It uses `keyCode`, which is deprecated.
 
-- Open the index.html file in your web browser.
-- Locate the drum pad you want to play.
-- Click on the drum pad or press the corresponding key on your keyboard.
-- The drum sound will be played, and the drum pad will visually highlight.
-
-## Customization
-You can customize the drum kit by modifying the HTML, CSS, and JavaScript code.
-
-- HTML: You can add or remove drum pads by editing the HTML code. Each drum pad is represented by a <div> element with a specific data-key attribute.
-- CSS: You can modify the styles in the CSS code to change the appearance of the drum pads and the overall design.
-- JavaScript: You can customize the drum sounds or add additional functionality by editing the inline JavaScript code. Each drum pad has an associated event listener that plays the corresponding sound.
-
-## Contribution
-Contributions to the drum kit project are welcome. If you find any issues or have suggestions for improvements, feel free to open an issue or submit a pull request.
-
-## Deployed site 
-deployed site <a href="https://inongoy.github.io/Drum-Kit-/">here</a>.
-  
-Enjoy playing the drums!
+## Project structure
+```
+index.html        layout and script
+Assets/style.css  styles
+sounds/           drum sound files
+background.jpg    background image
+```
